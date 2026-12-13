@@ -1,80 +1,82 @@
-# Taste of Home: One Line, One Trick — candidates
+# Taste of Home v2 — candidates, second pass, head-to-head gate
 
-Skill: copywriter (write 20-30, clarity over cleverness, cut hard, 5-pass edit)
-+ eval-frameworks (head-to-head sliced by judge criteria, never aggregate-only).
-Gate (RULES.txt): /output/entry.txt UTF-8, 1-200 characters, not only whitespace.
-Judge criteria in order: 1 named dish + one trick that makes it taste like home;
-2 mouth-watering on the page (butter, crust, steam, sizzle, smell, cook tonight);
-3 a smile from the cooking (wry / absurd family detail, not bolted on);
-4 one concrete doable trick (spoon of something, rest, pan, temperature,
-grandparent's habit), not "cook with love"; 5 one natural utterance at own table.
+WHY: v1 r1 rank 1137/3685, gap 1136 to paid top-1 ($0) — upgrade on poor rank.
+SKILL: copywriter (28 candidates, clarity over cleverness, cut ~25%, 5-pass edit)
++ eval-frameworks (gate sliced by judge criteria, never aggregate-only).
+Both SKILL.md read fully, security-checked: methodology only, no scripts run.
+Fee verified FREE via kit `makefun fee show` (no_entry_fee). Kit re-downloaded
+fresh, RULES.txt read: 1 named dish + one trick, 2 mouth-watering first,
+3 smile growing out of cooking, 4 one concrete doable trick, 5 natural
+utterance; gate 1–200 chars UTF-8, one line.
 
-## Candidates (first pass, unedited order)
-
-1. Dad's grilled cheese: mayonnaise on the outside, fried low until the crust shatters and cheese pulls to my chin — still cut diagonally, "for structural reasons."
-2. Mum's beef rendang tastes like home: simmer the beef in chilli coconut milk until the sauce splits, darkens and fries it glossy — it's done when the spoon stands up and complains.
-3. Mum's nasi goreng: cold leftover rice in a smoking wok with kecap manis, garlic and chilli, fried until sweet, smoky and crisp at the edges — the "burnt bits" Mum denies making are the best part.
-4. Mum's chicken dumplings taste like home: fry them, splash in water, lid on to steam, then uncover until the bottoms turn lacy and golden — Dad calls his missing three "quality control."
-5. Mum's soto ayam tastes like home: fry turmeric paste until its oil splits, simmer shredded chicken in the golden broth, finish with lime and fried shallots — seconds are mandatory, not a compliment.
-6. Mum's banana bread: brown the butter, use bananas black enough to embarrass us, bake until the top cracks and the kitchen smells like a hug — Dad calls his second slice "the unwanted heel."
-7. Grandma's chicken congee: simmer the rice until it bursts into silk, finish with white pepper and fried shallots — she calls it medicine, then adds a second egg when nobody's looking.
-8. Mum's mashed potatoes: push them through a ricer, fold in hot milk and too much butter — never let Dad "help"; his lumps have seniority.
-9. Mum's roast chicken: salt it the night before, roast hot until the skin crackles, rest it 15 minutes while Dad guards it like the gravy depends on him. It does.
-10. Dad's tomato soup: roast the tomatoes until their edges char, blend with a knob of butter — the grilled cheese for dunking is not optional, it's load-bearing.
-11. Mum's dal: pour sizzling ghee with mustard seeds and curry leaves over the lentils at the very end — Dad hears the crackle from the sofa and appears holding a bowl.
-12. Grandma's meatloaf: soak the breadcrumbs in milk, glaze it twice, rest it before slicing — Grandpa still asks if there's "a spare end piece," every single time.
-13. Mum's spaghetti bolognese: a splash of milk and three patient hours until the sauce clings glossy to every strand — Dad twirls his fork like he's winding up the week.
-14. Dad's pancakes: rest the batter 10 minutes, fry in foaming butter until the edges lace — he flips the first one to the dog and calls it "the tax."
-15. Mum's chicken adobo: let the vinegar cook off before stirring, so the sauce turns dark, garlicky and glossy — she counts the bay leaves out loud, like they're suspects.
-16. Grandma's apple pie: macerate the apples, bake until the juices bubble thick through the lattice — Grandpa "tests" the crust edge before it has even cooled.
-17. Mum's shakshuka: bloom smoked paprika in olive oil, crack the eggs into the bubbling tomatoes, lid on for four minutes — Dad mops the pan with bread and calls it washing up.
-18. Dad's fried rice: yesterday's rice, a wok hot enough to smoke, egg scrambled in the corner — he calls the crispy grains stuck to the pan "the chef's portion."
-19. Mum's mac and cheese: sharp cheddar plus a spoon of mustard, baked until the top blisters — the corner piece is allocated by a family treaty nobody remembers signing.
-20. Grandma's dumpling soup: a thumb of ginger and a splash of sesame oil at the end, steam fogging your glasses — she always ladles you one more than you asked for.
-21. Mum's curry rice: toast the spices in oil until the whole house smells like Sunday, then a knob of butter at the end — Dad "just tastes" three spoonfuls before serving.
-22. Dad's omelette: whisk with a fork, low heat, pull it off while it still shines — he serves it on the good plate, for no occasion, which is the occasion.
-23. Mum's opor ayam: fry the spice paste until the coconut milk splits and shines, simmer the chicken gentle — she says patience is an ingredient and bills us accordingly.
-24. Grandma's banana fritters: rice flour in the batter so they shatter, fry until deep gold — she eats the first one standing at the stove, "to check the oil."
-25. Mum's chicken soup: fry the onion in chicken fat until golden before any water goes in — the steam alone fixes moods she then denies having caused.
-26. Dad's garlic bread: butter softened, never melted, so it soaks in instead of sliding off, broiled until the edges singe — he makes one extra slice "for the table," meaning himself.
-
-## Head-to-head gate (sliced by criteria, top 5)
-
-- #2 rendang: C1 dish+one trick (simmer till sauce splits) strong; C2 chilli
-  coconut milk, darkens, fries glossy — rich, visual, cook-tonight; C3 spoon
-  stands up and complains — absurd family detail growing out of the cooking
-  (thickness test), freshest joke of the set; C4 concrete doable endpoint
-  (sauce splits) a cook can watch for; C5 one natural utterance. Distinctive
-  in a field of soups/grilled cheese — novelty helps pairwise.
-- #1 grilled cheese: C2 strongest single image (crust shatters, cheese pull),
-  C4 mayo-outside is the cleanest one-move trick, C3 diagonal/structural is
-  good; loses on distinctiveness — mayo grilled cheese is the likeliest
-  duplicate in ~788 entries, and C3 is a milder smile than #2.
-- #4 dumplings: C2 lacy golden bottoms strong, C4 potsticker sequence is
-  several moves, not one trick; C3 "quality control" is a stock trope.
-- #3 nasi goreng: C2 smoking wok/crisp edges strong, C4 cold rice is one
-  clear trick, C3 burnt-bits denial good; kecap manis needs no gloss for a
-  food-literate judge, but the line runs longest and C5 reads more list-like.
-- #6 banana bread: C2 smell-of-hug warm, C4 brown butter + black bananas is
-  two tricks; C3 heel joke decent. Weaker C1 (one trick blurred).
-
-Winner: #2 rendang — wins C3 outright, ties/wins C1+C4, close on C2, most
-distinctive. Second editing pass below.
-
-## Second pass (thinking_revised)
-
-Draft: "Mum's beef rendang tastes like home: simmer the beef in chilli coconut
-milk until the sauce splits, darkens and fries it glossy — it's done when the
+## Diagnosis of v1 (184 chars, rank 1137/3685)
+"Mum's beef rendang tastes like home: simmer the beef tender in chilli coconut
+milk until the sauce splits, darkens and fries it glossy — it's done when a
 spoon stands up and complains."
-Pass 1 structure: dish, trick, joke last — keep. Pass 2 cuts: "the beef"
-after rendang is redundant but anchors the simmer; try dropping "beef" once
-("Mum's rendang") — weaker C1 for readers who don't know rendang is beef;
-keep "beef rendang", cut "the" before spoon? "when a spoon stands up" reads
-more like a test anyone can do (C4) and less like one magic spoon. Pass 3
-clarity: "sauce splits" is the real rendang endpoint (oil separates) — keep,
-it is the specific trick. Pass 4 voice aloud: "fries it glossy" lands;
-"stands up and complains" is the smile, keep last. Pass 5 power: add
-"tender"? Rendang beef goes tender then fries — "simmer the beef tender in
-chilli coconut milk" adds mouth-watering (C2) for one word. Adopt.
+- Dish/trick present but trick is a multi-stage process, not one move.
+- Sensory payoff arrives late; "splits" can read as a fault, not appetite.
+- Smile (spoon complains) is bolted-on personification, not family behaviour.
+- Long, clause-heavy; less natural as something said at a table.
+Fix: universal dish, instant crust/cheese sensory verbs, one surprising
+concrete move, family behaviour as the smile, cut hard.
 
-FINAL: Mum's beef rendang tastes like home: simmer the beef tender in chilli coconut milk until the sauce splits, darkens and fries it glossy — it's done when a spoon stands up and complains.
+## 28 fresh candidates (chars)
+1. (151) Mum's grilled cheese is home: mayo outside, not butter, fried low till the crust shatters and cheddar pulls in strings — we fight for the corner piece.
+2. (154) Mum's grilled cheese tastes of home: mayo outside, not butter, fried low till crust shatters and cheddar pulls in strings — we fight for the corner piece.
+3. (150) Home is Mum's grilled cheese: mayo outside, not butter, fried low till the crust shatters and cheddar stretches in strings — we fight for the corners.
+4. (142) Dad's blueberry pancakes are home: rest the batter ten minutes, fry till berries burst purple in butter — the first ugly one is the dog's tax.
+5. (147) Grandma's mac and cheese is home: mustard whisked into molten cheddar under crackling buttered crumbs — silence, then everyone reaches for seconds.
+6. (124) Mum's chicken soup is home: lemon squeezed in last, broth golden and steaming — it fogs your glasses before the first slurp.
+7. (147) Dad's egg fried rice is home: yesterday's cold rice in a smoking wok, every grain toasted, egg scrambled through — leftovers never survive the pan.
+8. (135) Grandma's apple pie is home: frozen butter grated into flour, crust flaking over cinnamon apples — warm forks negotiate the last slice.
+9. (128) Mum's banana bread is home: brown butter and bananas gone black, crust crackling, middle soft — the heel slice starts arguments.
+10. (136) Grandpa's mashed potatoes are home: riced hot, warm milk, a butter pool melting in the middle — gravy boats get refilled without asking.
+11. (134) Dad's tomato pasta is home: a ladle of pasta water and butter till the sauce turns glossy and clings — slurping is table manners here.
+12. (130) Grandma's chocolate-chip cookies are home: brown butter, crisp edges, molten centres, flaky salt — she hides the tin from Grandpa.
+13. (137) Mum's roast chicken is home: salted overnight, skin roasted glass-crisp, juices pooling for bread — Dad carves, we steal the crispy bits.
+14. (134) Nana's cinnamon rolls are home: brown-sugar filling leaking into caramel under soft spirals — the middle one is claimed before baking.
+15. (134) Dad's French toast is home: stale bread soaked in cinnamon custard, fried in butter till edges caramelise — syrup negotiations follow.
+16. (137) Grandma's dumplings are home: pleated tight, fried then steamed till bottoms crisp and tops go silky — chopsticks race for the lacy ones.
+17. (127) Mum's beef stew is home: beef floured and browned hard, dumplings steamed on top till fluffy — the pot gets scraped with bread.
+18. (122) Grandpa's scrambled eggs are home: low heat, plenty of butter, pulled while still glossy — toast soldiers report for duty.
+19. (136) Mum's lemon drizzle cake is home: warm sponge poked all over so syrup sinks in, top crackling sweet — slices shrink when she turns away.
+20. (130) Dad's smash burgers are home: patties pressed thin till edges lace and crisp, cheese melting over — napkins surrender immediately.
+21. (127) Nana's shepherd's pie is home: fork-ridged mash broiled till peaks crisp over savoury lamb — everyone wants the crunchy corner.
+22. (137) Mum's garlic bread is home: buttered both sides and toasted till it shatters, parsley everywhere — the basket empties before pasta lands.
+23. (116) Grandma's rice pudding is home: slow-baked till a golden skin forms, nutmeg on top — we fight politely for the skin.
+24. (133) Dad's omelette is home: eggs whisked frothy, butter foaming, folded while the centre still trembles — ketchup is banned at his table.
+25. (125) Mum's tomato soup is home: tomatoes roasted till edges char, blended silky with cream — grilled cheese always drowns happily.
+26. (123) Grandma's porridge is home: oats toasted in butter first, salt, honey melting on top — spoons stand guard over their bowls.
+27. (127) Dad's pancakes are home: batter rested, butter sizzling, blueberries bursting purple — the first ugly pancake is the dog's tax.
+28. (130) Mum's lasagne is home: ragù simmered thick, rested twenty minutes so slices stand tall — the crispy edge piece is family currency.
+
+## Genuine second editing pass (top 5, 5-pass: structure/cuts/clarity/voice/power)
+- Grilled cheese #1: added "golden" before crust (colour = appetite, criterion 2);
+  kept "mayo outside, not butter" (the one surprising move); "shatters/pulls in
+  strings" kept as the two strongest sensory verbs; corner-piece fight kept.
+  Final 158 chars.
+- Pancakes #27: funniest smile (dog's tax) but resting batter is an invisible
+  trick — judge cannot taste it; loses criterion 4 to mayo.
+- Mac and cheese #5: mustard is clever, but "silence, then seconds" is generic
+  and crumbs add a second trick; loses criteria 3–4 clarity.
+- Cookies #12: strong, but brown butter + flaky salt reads as two tricks and
+  hiding the tin is a stock grandma beat.
+- Apple pie #8: frozen-butter trick is concrete, but "warm forks negotiate"
+  is weaker grammar and a softer smile than fighting for a corner piece.
+
+## Head-to-head gate: v2 vs v1, sliced by judge criteria (eval-frameworks)
+1. Dish + one trick: v2 WIN — grilled cheese + single mayo move; v1's trick is
+   a whole simmer-split-darken-fry process.
+2. Mouth-watering (most important): v2 WIN decisively — golden crust shatters,
+   cheddar pulls in strings, instantly pictured; v1's sauce "splits" needs
+   explanation before it sounds delicious.
+3. Smile: v2 WIN — fighting for the corner piece is real family behaviour
+   growing out of the cooking; v1's complaining spoon is bolted-on whimsy.
+4. Concrete doable trick: v2 WIN — spread mayo outside instead of butter,
+   fry low; anyone can do it tonight. V1 needs hours and judgement calls.
+5. Natural utterance: v2 WIN — 158 vs 184 chars, one breath, said at a table;
+   v1 stacks subordinate clauses.
+Gate result: v2 wins all 5 slices, decisively on 2 and 4. Proceed.
+
+## Final v2 line (158 chars, 160 bytes, one line, no trailing newline)
+Mum's grilled cheese is home: mayo outside, not butter, fried low till the golden crust shatters and cheddar pulls in strings — we fight for the corner piece.
