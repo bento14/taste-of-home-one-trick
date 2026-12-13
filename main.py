@@ -30,8 +30,16 @@ TEST = "— it's done when a spoon stands up and complains."
 
 
 def build_line():
-    """Join the beats into the single home recipe line."""
-    return "%s %s %s" % (DISH, TRICK, TEST)
+    """Join the beats into the single home recipe line.
+
+    Each beat is stripped before joining so the spacing between dish,
+    trick and family test is always exactly one space, whatever edits
+    the beat constants get later.
+    """
+    beats = [beat.strip() for beat in (DISH, TRICK, TEST)]
+    if not all(beats):
+        raise ValueError("every beat of the line must be non-empty")
+    return " ".join(beats)
 
 
 def resolve_output_path():
@@ -54,6 +62,10 @@ def gate_failures(text):
         )
     if "\n" in text or "\r" in text:
         failures.append("entry must be exactly one line")
+    if "\t" in text or "  " in text:
+        # A recipe line read aloud at the table has single spaces only;
+        # a tab or double space would read as a typo, not a trick.
+        failures.append("entry must use single spaces, no tabs")
     try:
         text.encode("utf-8")
     except UnicodeEncodeError:
